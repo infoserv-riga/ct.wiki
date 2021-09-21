@@ -39,5 +39,42 @@ _главный текст_
     * Подтверждение таможенного кода
     * Нотариальное заверение и перевод документов
 
+# Сервисы
+
+## Транспортно-логистическое обслуживание
+Транспортировка автотранспортом
+
+![logistika](https://user-images.githubusercontent.com/34252596/134244728-7c7353b9-dafd-4622-83cc-7d89bfdde949.png)
+Link: http://trailtrans.ru/
+
+## Квадратная стальная Балка
+
+изготовлены на машине непрерывного литья заготовок высшего качества с размерами 125 мм x 125 мм x 12000 мм или 130 мм x 130 мм x 12000 мм, изготовлены из стали класса 3 или 5, в зависимости от вашего заказа или потребностей 
+
+марка S355 
+
+Размер варьируется от 190 мм x 190 мм до 450 мм x 450 мм.
+
+![steel-bloom](https://user-images.githubusercontent.com/34252596/134244616-97c23bb4-d849-4636-92b2-102391ef9f1f.jpg)
+
+## Вторичный алюминий
+
+слитки для раскисления стали - марки UK - LM25; Классификация ЕС - ENAC-42000 и ENAC-AlSi7Mg; Немецкая классификация - G-AlSi12 (Cu); Классификация США - 356 / 357.0 / A0356) a) Химические компоненты D 226, GB LM, Si 8.0-, Fe 1.3, Cu 2.0, Mn 055, Mg 0,05, Cr 0,15, Ni 0,55, Zn 1,2, Pb 0,35, Sn 0,25, Ti 0,25
+
+![pakety](https://user-images.githubusercontent.com/34252596/134245092-bdfdff16-ccd6-4f11-9b6d-0e712ae59de7.png)
+
+## Окатыши железорудные
+
+![1280px-TaconitePellet](https://user-images.githubusercontent.com/34252596/134245699-405d0564-fc8f-4c2d-832d-84a62d27eda9.jpg)
+
+## Бентонит и бентопороошок
+![Ashapura](https://user-images.githubusercontent.com/34252596/134245632-273df1cd-ac38-49e1-9c20-87ba857fcb2c.png)
+
+# Подвал
+
+ПИШИТЕ: info@cargo-terminal.lv CC vladimir.cargoterminal.steel@mail.ru petukhov.nikolai-steel@yandex.ru
+
+© 2021 Cargo Termial
+
 
 
