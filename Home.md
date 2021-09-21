@@ -7,7 +7,7 @@
 
 [КОНТАКТЫ](https://github.com/infoserv-riga/ct/wiki/Contacts)
 
-НОВОСТИ
+[НОВОСТИ](https://github.com/infoserv-riga/ct/wiki/News)
 
 
 ***
