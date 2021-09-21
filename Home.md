@@ -5,7 +5,7 @@
 
 ГЛАВНАЯ
 
-КОНТАКТЫ
+(КОНТАКТЫ)[https://github.com/infoserv-riga/ct/wiki/Contacts]
 
 НОВОСТИ
 
