@@ -70,7 +70,7 @@ Link: http://trailtrans.ru/
 
 ![1280px-TaconitePellet](https://user-images.githubusercontent.com/34252596/134245699-405d0564-fc8f-4c2d-832d-84a62d27eda9.jpg)
 
-## Бентонит и бентопороошок
+## Бентонит и бентопорошок
 ![Ashapura](https://user-images.githubusercontent.com/34252596/134245632-273df1cd-ac38-49e1-9c20-87ba857fcb2c.png)
 ![Zagruzka](https://user-images.githubusercontent.com/34252596/134417849-e4fe58af-1037-429d-bfce-7d2f67ff94bc.png)
 
